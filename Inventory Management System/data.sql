@@ -1,0 +1,161 @@
+-- Categories
+
+INSERT INTO categories 
+(category_id, category_name)
+VALUES
+(1, 'Electronics'),
+(2, 'Groceries'),
+(3, 'Accessories'),
+(4, 'Stationery'),
+(5, 'Bakery');
+
+-- Suppliers
+
+INSERT INTO suppliers VALUES
+(1, 'JTech Ltd', 'jtech@gmail.com', '08012345678'),
+(2, 'JFarms', 'jfarm@gmail.com', '08087654321'),
+(3, 'JBoutique', 'jboutiquegmail.com', '08037664421'),
+(4, 'OfficePro Supplies', 'officepro@gmail.com', '08111222333'),
+(5, 'JBakers', 'jbakers@gmail.com', '08087654321');
+
+-- Products
+
+INSERT INTO products 
+(product_id, product_name, category_id, supplier_id, cost_price, selling_price)
+VALUES
+(1, 'Laptop', 1, 1, 400000, 500000),
+(2, 'Smartphone', 1, 1, 150000, 200000),
+(3, 'Rice Bag', 2, 2, 30000, 38000),
+(4, 'Notebook', 3, 4, 500, 1000),
+(5, 'Pen Pack', 3, 4, 200, 500),
+(6, 'Desktop Computer', 1, 1, 250000, 320000),
+(7, 'Wireless Mouse', 1, 1, 5000, 8000),
+(8, 'Keyboard', 1, 1, 7000, 12000),
+(9, 'Printer', 1, 4, 80000, 100000),
+(10, 'Scanner', 1, 4, 60000, 85000),
+(11, 'Beans Bag', 2, 2, 25000, 32000),
+(12, 'Garri Bag', 2, 2, 15000, 22000),
+(13, 'Yam Tubers', 2, 2, 10000, 15000),
+(14, 'Palm Oil (25L)', 2, 2, 40000, 52000),
+(15, 'Vegetable Oil', 2, 2, 12000, 16000),
+(16, 'A4 Paper Ream', 3, 4, 7000, 10000),
+(17, 'Stapler', 3, 4, 1500, 3000),
+(18, 'Envelope Pack', 3, 4, 2000, 4000),
+(19, 'Marker Pen', 3, 4, 500, 1200),
+(20, 'File Folder', 3, 4, 800, 2000),
+(21, 'Office Chair', 3, 4, 25000, 40000),
+(22, 'Office Table', 3, 4, 50000, 70000),
+(23, 'Bookshelf', 3, 4, 45000, 65000),
+(24, 'Desk Lamp', 3, 4, 7000, 12000),
+(25, 'Whiteboard', 3, 4, 15000, 25000),
+(26, 'Bread Loaf', 4, 5, 800, 1500),
+(27, 'Cake (Medium)', 4, 5, 5000, 9000),
+(28, 'Meat Pie', 4, 5, 300, 800),
+(29, 'Doughnut', 4, 5, 200, 600),
+(30, 'Biscuit Pack', 4, 5, 500, 1200),
+(31, 'Chocolate Bar', 4, 5, 700, 1500),
+(32, 'Ice Cream', 4, 5, 1500, 3000),
+(33, 'Soft Drink', 4, 5, 300, 700),
+(34, 'Bottled Water', 4, 5, 100, 300),
+(35, 'Energy Drink', 4, 5, 500, 1200),
+(36, 'Jeans Trouser', 5, 3, 8000, 15000),
+(37, 'T-Shirt', 5, 3, 3000, 7000),
+(38, 'Sneakers', 5, 3, 12000, 25000),
+(39, 'Jacket', 5, 3, 10000, 22000),
+(40, 'Cap', 5, 3, 1500, 4000),
+(41, 'Socks Pack', 5, 3, 1000, 3000),
+(42, 'Belt', 5, 3, 2000, 5000),
+(43, 'Handbag', 5, 3, 7000, 15000),
+(44, 'Perfume', 5, 3, 5000, 12000),
+(45, 'Wristwatch', 5, 3, 10000, 20000),
+(46, 'USB Flash Drive', 1, 1, 4000, 8000),
+(47, 'Power Bank', 1, 1, 7000, 15000),
+(48, 'Extension Box', 1, 1, 5000, 10000),
+(49, 'Router', 1, 1, 15000, 25000),
+(50, 'External Hard Drive', 1, 1, 25000, 40000);
+
+-- Inventory
+
+INSERT INTO inventory 
+(inventory_id, product_id, stock_quantity, reorder_level, last_updated)
+VALUES
+(1, 1, 15, 5, CURRENT_TIMESTAMP),
+(2, 2, 8, 5, CURRENT_TIMESTAMP),
+(3, 3, 50, 20, CURRENT_TIMESTAMP),
+(4, 4, 100, 30, CURRENT_TIMESTAMP),
+(5, 5, 200, 50, CURRENT_TIMESTAMP),
+(6, 6, 25, 10, CURRENT_TIMESTAMP),
+(7, 7, 60, 15, CURRENT_TIMESTAMP),
+(8, 8, 40, 10, CURRENT_TIMESTAMP),
+(9, 9, 12, 5, CURRENT_TIMESTAMP),
+(10, 10, 18, 5, CURRENT_TIMESTAMP),
+(11, 11, 70, 25, CURRENT_TIMESTAMP),
+(12, 12, 90, 30, CURRENT_TIMESTAMP),
+(13, 13, 120, 40, CURRENT_TIMESTAMP),
+(14, 14, 35, 10, CURRENT_TIMESTAMP),
+(15, 15, 80, 20, CURRENT_TIMESTAMP),
+(16, 16, 150, 50, CURRENT_TIMESTAMP),
+(17, 17, 300, 100, CURRENT_TIMESTAMP),
+(18, 18, 500, 150, CURRENT_TIMESTAMP),
+(19, 19, 1000, 300, CURRENT_TIMESTAMP),
+(20, 20, 450, 120, CURRENT_TIMESTAMP),
+(21, 21, 60, 20, CURRENT_TIMESTAMP),
+(22, 22, 40, 15, CURRENT_TIMESTAMP),
+(23, 23, 25, 10, CURRENT_TIMESTAMP),
+(24, 24, 80, 25, CURRENT_TIMESTAMP),
+(25, 25, 30, 10, CURRENT_TIMESTAMP);
+
+-- Sales
+
+INSERT INTO sales (sale_id, product_id, quantity_sold, sale_date)
+VALUES
+(1, 1, 2, '2026-04-01'),
+(2, 2, 5, '2026-04-02'),
+(3, 3, 10, '2026-04-03'),
+(4, 4, 20, '2026-04-04'),
+(5, 5, 30, '2026-04-05'),
+(6, 1, 1, '2026-04-06'),
+(7, 2, 2, '2026-04-07'),
+(8, 6, 3, '2026-04-08'),
+(9, 7, 6, '2026-04-09'),
+(10, 8, 4, '2026-04-10'),
+(11, 9, 2, '2026-04-11'),
+(12, 10, 1, '2026-04-12'),
+(13, 11, 8, '2026-04-13'),
+(14, 12, 12, '2026-04-14'),
+(15, 13, 15, '2026-04-15'),
+(16, 14, 5, '2026-04-16'),
+(17, 15, 9, '2026-04-17'),
+(18, 16, 25, '2026-04-18'),
+(19, 17, 40, '2026-04-19'),
+(20, 18, 60, '2026-04-20'),
+(21, 19, 100, '2026-04-21'),
+(22, 20, 35, '2026-04-22'),
+(23, 21, 3, '2026-04-23'),
+(24, 22, 2, '2026-04-24'),
+(25, 23, 1, '2026-04-25'),
+(26, 24, 4, '2026-04-26'),
+(27, 25, 2, '2026-04-27'),
+(28, 26, 50, '2026-04-28'),
+(29, 27, 20, '2026-04-29'),
+(30, 28, 80, '2026-04-30'),
+(31, 29, 120, '2026-05-01'),
+(32, 30, 90, '2026-05-02'),
+(33, 31, 45, '2026-05-03'),
+(34, 32, 10, '2026-05-04'),
+(35, 33, 200, '2026-05-05'),
+(36, 34, 300, '2026-05-06'),
+(37, 35, 150, '2026-05-07'),
+(38, 36, 5, '2026-05-08'),
+(39, 37, 8, '2026-05-09'),
+(40, 38, 3, '2026-05-10'),
+(41, 39, 4, '2026-05-11'),
+(42, 40, 6, '2026-05-12'),
+(43, 41, 10, '2026-05-13'),
+(44, 42, 7, '2026-05-14'),
+(45, 43, 2, '2026-05-15'),
+(46, 44, 1, '2026-05-16'),
+(47, 45, 3, '2026-05-17'),
+(48, 46, 15, '2026-05-18'),
+(49, 47, 12, '2026-05-19'),
+(50, 48, 18, '2026-05-20');
